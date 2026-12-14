@@ -1,0 +1,16 @@
+<p><a routerLink="/vehiculos">← Volver al catálogo</a></p>
+@if (vehiculo(); as coche) {
+  <article class="card">
+    <h1>{{ coche.nombre }}</h1>
+    <dl class="specs">
+      <div><dt>Año</dt><dd>{{ coche.anio }}</dd></div>
+      <div><dt>Categoría</dt><dd>{{ coche.categoria }}</dd></div>
+      <div><dt>Potencia</dt><dd>{{ coche.potencia }} CV</dd></div>
+    </dl>
+    <h2>Historial</h2>
+    <p>{{ coche.historial }}</p>
+  </article>
+} @else {
+  <h1>Ficha técnica</h1>
+  <p role="status">{{ cargando() ? 'Cargando ficha…' : error() ? 'No se ha podido cargar la ficha.' : 'No se encontró el vehículo.' }}</p>
+}

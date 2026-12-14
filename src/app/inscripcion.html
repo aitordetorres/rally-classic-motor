@@ -1,0 +1,32 @@
+<h1>Inscripción</h1>
+<p>Formulario de demostración. La confirmación se muestra en pantalla y los datos se descartan al salir.</p>
+<section class="card" aria-labelledby="datos">
+  <h2 id="datos">Datos de participante y vehículo</h2>
+  <form class="registration" #formulario="ngForm" (ngSubmit)="registrar(formulario)" (input)="participante.set('')">
+    <p>Todos los campos son obligatorios.</p>
+    <div class="field-grid">
+      <label class="field">Nombre y apellidos
+        <input class="field__input" name="nombre" autocomplete="name" ngModel required minlength="3" pattern=".*\S.*" #nombre="ngModel"
+          aria-describedby="error-nombre" [attr.aria-invalid]="nombre.touched && nombre.invalid ? 'true' : null">
+        <span class="field__error" id="error-nombre">{{ nombre.touched && nombre.invalid ? 'Introduce un nombre de al menos tres caracteres.' : '' }}</span>
+      </label>
+      <label class="field">Correo electrónico
+        <input class="field__input" name="correo" type="email" autocomplete="email" ngModel required email #correo="ngModel"
+          aria-describedby="error-correo" [attr.aria-invalid]="correo.touched && correo.invalid ? 'true' : null">
+        <span class="field__error" id="error-correo">{{ correo.touched && correo.invalid ? 'Introduce un correo válido.' : '' }}</span>
+      </label>
+      <label class="field">Marca y modelo
+        <input class="field__input" name="modelo" ngModel required minlength="2" pattern=".*\S.*" #modelo="ngModel"
+          aria-describedby="error-modelo" [attr.aria-invalid]="modelo.touched && modelo.invalid ? 'true' : null">
+        <span class="field__error" id="error-modelo">{{ modelo.touched && modelo.invalid ? 'Introduce la marca y el modelo.' : '' }}</span>
+      </label>
+      <label class="field">Año de fabricación (1900–{{ anioMaximo }})
+        <input class="field__input" name="anio" type="number" ngModel required min="1900" [max]="anioMaximo" #anio="ngModel"
+          aria-describedby="error-anio" [attr.aria-invalid]="anio.touched && anio.invalid ? 'true' : null">
+        <span class="field__error" id="error-anio">{{ anio.touched && anio.invalid ? 'Introduce un año dentro del intervalo indicado.' : '' }}</span>
+      </label>
+    </div>
+    <button class="button button--primary" type="submit">Confirmar inscripción</button>
+    <p role="status">{{ participante() ? 'Inscripción de prueba completada para ' + participante() + '.' : '' }}</p>
+  </form>
+</section>

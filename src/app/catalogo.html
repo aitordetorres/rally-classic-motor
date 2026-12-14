@@ -1,0 +1,29 @@
+<h1>Catálogo de vehículos</h1>
+<div class="field-grid">
+  <label class="field">Buscar por modelo
+    <input class="field__input" type="search" [ngModel]="busqueda()" (ngModelChange)="busqueda.set($event)">
+  </label>
+  <label class="field">Categoría
+    <select class="field__input" [ngModel]="categoria()" (ngModelChange)="categoria.set($event)">
+      <option value="">Todas</option>
+      @for (opcion of categorias(); track opcion) {
+        <option [value]="opcion">{{ opcion }}</option>
+      }
+    </select>
+  </label>
+</div>
+@if (error()) {
+  <p role="alert">No se ha podido cargar el catálogo.</p>
+} @else {
+  <p role="status">{{ cargando() ? 'Cargando catálogo…' : filtrados().length + ' vehículos encontrados' }}</p>
+  <div class="vehicle-grid">
+    @for (vehiculo of filtrados(); track vehiculo.id) {
+      <article class="card">
+        <p class="eyebrow">{{ vehiculo.categoria }} · {{ vehiculo.anio }}</p>
+        <h2>{{ vehiculo.nombre }}</h2>
+        <p>{{ vehiculo.historial }}</p>
+        <a [routerLink]="['/vehiculos', vehiculo.id]">Ficha del {{ vehiculo.nombre }}</a>
+      </article>
+    }
+  </div>
+}

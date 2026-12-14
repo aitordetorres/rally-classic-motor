@@ -1,0 +1,30 @@
+import { HttpClient } from '@angular/common/http';
+import { Component, inject, signal } from '@angular/core';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { Vehiculo } from './vehiculo';
+
+@Component({
+  selector: 'app-ficha',
+  standalone: true,
+  imports: [RouterLink],
+  templateUrl: './ficha.html',
+})
+export class Ficha {
+  vehiculo = signal<Vehiculo | undefined>(undefined);
+  cargando = signal(true);
+  error = signal(false);
+
+  constructor() {
+    const id = inject(ActivatedRoute).snapshot.paramMap.get('id');
+    inject(HttpClient).get<Vehiculo[]>('vehiculos.json').subscribe({
+      next: vehiculos => {
+        this.vehiculo.set(vehiculos.find(vehiculo => vehiculo.id === id));
+        this.cargando.set(false);
+      },
+      error: () => {
+        this.error.set(true);
+        this.cargando.set(false);
+      },
+    });
+  }
+}
