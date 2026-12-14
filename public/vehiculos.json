@@ -1,0 +1,29 @@
+[
+  {
+    "id": "mini",
+    "nombre": "Mini Cooper S",
+    "anio": 1967,
+    "categoria": "Turismo",
+    "potencia": 76,
+    "historial": "Su tamaño compacto y su agilidad hicieron del Mini un habitual de los rallies europeos en los años sesenta.",
+    "destacado": true
+  },
+  {
+    "id": "porsche",
+    "nombre": "Porsche 911 SC",
+    "anio": 1980,
+    "categoria": "Deportivo",
+    "potencia": 188,
+    "historial": "El 911 SC mantuvo la silueta y el motor bóxer trasero que identifican al modelo. Esta ficha representa una unidad de carretera.",
+    "destacado": true
+  },
+  {
+    "id": "seat",
+    "nombre": "SEAT 124 Sport 1800",
+    "anio": 1973,
+    "categoria": "Coupé",
+    "potencia": 118,
+    "historial": "El 124 Sport fue la variante coupé de la familia 124, con motor de doble árbol de levas y una carrocería de dos puertas.",
+    "destacado": false
+  }
+]

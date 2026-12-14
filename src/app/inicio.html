@@ -1,0 +1,31 @@
+<section class="hero" aria-labelledby="titulo">
+  <div class="hero__copy">
+    <p class="eyebrow">Classic Motor Club · Madrid</p>
+    <h1 id="titulo">I Rally &amp; Concentración Histórica Classic Motor</h1>
+    <p>Una jornada de exposición y regularidad para disfrutar de los clásicos en movimiento.</p>
+    <a class="button" routerLink="/programa">Ver programa</a>
+  </div>
+  <img class="hero__image" src="rally.jpg" alt="Automóvil clásico preparado para rally" width="1200" height="800">
+</section>
+
+<section class="section" aria-labelledby="destacados">
+  <h2 id="destacados">Vehículos destacados</h2>
+  @if (error()) {
+    <p role="alert">No se han podido cargar los vehículos destacados.</p>
+  }
+  <div class="vehicle-grid">
+    @for (vehiculo of destacados(); track vehiculo.id) {
+      <article class="card">
+        <p class="eyebrow">{{ vehiculo.categoria }} · {{ vehiculo.anio }}</p>
+        <h3>{{ vehiculo.nombre }}</h3>
+        <p>{{ vehiculo.historial }}</p>
+        <a [routerLink]="['/vehiculos', vehiculo.id]">Ficha del {{ vehiculo.nombre }}</a>
+      </article>
+    }
+  </div>
+</section>
+<section class="section" aria-labelledby="encuentro">
+  <h2 id="encuentro">Punto de encuentro</h2>
+  <p>Explanada del Puente del Rey, Madrid Río. Recepción de participantes a las 09:00.</p>
+  <img class="route-map" src="encuentro.png" alt="Plano esquemático. La explanada del Puente del Rey está en Madrid Río, junto al acceso a la Casa de Campo." width="960" height="340">
+</section>
