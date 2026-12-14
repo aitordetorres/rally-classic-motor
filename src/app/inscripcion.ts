@@ -12,6 +12,9 @@ export class Inscripcion {
   participante = signal('');
 
   registrar(formulario: NgForm) {
+    if (!Number.isInteger(formulario.value.anio) && formulario.controls['anio'].valid) {
+      formulario.controls['anio'].setErrors({ entero: true });
+    }
     if (formulario.invalid) {
       formulario.control.markAllAsTouched();
       return;

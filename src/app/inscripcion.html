@@ -26,7 +26,7 @@
         <span class="field__error" id="error-anio">{{ anio.touched && anio.invalid ? 'Introduce un año dentro del intervalo indicado.' : '' }}</span>
       </label>
     </div>
-    <button class="button button--primary" type="submit">Confirmar inscripción</button>
-    <p role="status">{{ participante() ? 'Inscripción de prueba completada para ' + participante() + '.' : '' }}</p>
+    <button class="button button--primary registration__submit" type="submit">Confirmar inscripción</button>
+    <p class="registration__status" role="status">{{ participante() ? 'Inscripción de prueba completada para ' + participante() + '.' : '' }}</p>
   </form>
 </section>

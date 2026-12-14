@@ -1,0 +1,76 @@
+@use 'variables' as v;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: v.$space-xs v.$space-md;
+  border: 1px solid transparent;
+  border-radius: .3rem;
+  background: v.$cream;
+  color: v.$green-dark;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover,
+.button--demo-hover { background: v.$chrome; }
+.button:active,
+.button--demo-active { background: #e2c9ad; }
+.button--demo-focus { outline: 3px solid v.$wine; outline-offset: 3px; }
+
+.button--primary { background: v.$green; color: white; }
+.button--primary:hover { background: v.$green-dark; }
+.button--primary:active { background: v.$leather; }
+
+.button:disabled {
+  background: #e5e0d6;
+  color: #5a5d58;
+  cursor: default;
+}
+
+.card {
+  padding: v.$space-lg;
+  border: 1px solid v.$line;
+  border-radius: v.$radius;
+  background: v.$paper;
+  overflow-wrap: anywhere;
+}
+
+.field { display: grid; align-content: start; gap: v.$space-xs; font-weight: bold; }
+
+.field__input {
+  min-width: 0;
+  min-height: 44px;
+  padding: v.$space-xs v.$space-sm;
+  border: 1px solid v.$leather;
+  border-radius: .3rem;
+  background: white;
+  color: v.$ink;
+  font: inherit;
+  font-weight: normal;
+}
+
+.field__input[aria-invalid='true'] { border: 2px solid v.$wine; }
+.field__error { color: v.$wine; font-size: .9rem; }
+.field__error:empty { display: none; }
+
+.style-guide__buttons { display: flex; flex-wrap: wrap; gap: v.$space-md; }
+.style-guide__swatch {
+  padding: v.$space-xl v.$space-md;
+  border: 1px solid v.$line;
+  border-radius: v.$radius;
+  font-weight: bold;
+}
+.style-guide__swatch--green { background: v.$green; color: white; }
+.style-guide__swatch--cream { background: v.$cream; }
+.style-guide__swatch--leather { background: v.$leather; color: white; }
+.style-guide__swatch--chrome { background: v.$chrome; }
+.style-guide__swatch--wine { background: v.$wine; color: white; }
+.style-guide__heading { font-family: v.$font-heading; }
+.style-guide__heading--large { font-size: 2.2rem; }
+.style-guide__heading--medium { font-size: 1.6rem; }
+.style-guide__heading--small { font-size: 1.25rem; }
