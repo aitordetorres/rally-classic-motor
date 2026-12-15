@@ -15,6 +15,7 @@ export class Ficha {
   error = signal(false);
 
   constructor() {
+    // Busco un solo coche con el id de la dirección.
     const id = inject(ActivatedRoute).snapshot.paramMap.get('id');
     inject(HttpClient).get<Vehiculo[]>('vehiculos.json').subscribe({
       next: vehiculos => {

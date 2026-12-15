@@ -41,6 +41,9 @@ img { display: block; max-width: 100%; }
 .specs dt { font-weight: bold; }
 .specs dd { margin: 0; }
 
+.program-layout { display: grid; gap: v.$space-lg; }
+.program-layout__section { min-width: 0; }
+
 .timeline { list-style: none; padding: 0; max-width: 48rem; }
 .timeline__item { display: flex; gap: v.$space-md; padding-block: v.$space-sm; border-bottom: 1px solid v.$line; }
 .timeline__time { flex: 0 0 3.4rem; color: v.$wine; font-weight: bold; }
@@ -50,7 +53,9 @@ img { display: block; max-width: 100%; }
   .shell { width: min(100% - 2.5rem, 72rem); }
 }
 
+// Pongo el horario y el mapa en dos columnas a partir de tablet.
 @media (min-width: 768px) {
+  .program-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero__copy { padding: v.$space-xl; }
   .hero__image { min-height: 100%; }

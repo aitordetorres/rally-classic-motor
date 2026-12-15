@@ -11,6 +11,7 @@ import { Vehiculo } from './vehiculo';
   templateUrl: './catalogo.html',
 })
 export class Catalogo {
+  // Empiezo con la lista vacía hasta que se carga el JSON.
   vehiculos = signal<Vehiculo[]>([]);
   busqueda = signal('');
   categoria = signal('');
@@ -19,6 +20,7 @@ export class Catalogo {
 
   categorias = computed(() => [...new Set(this.vehiculos().map(vehiculo => vehiculo.categoria))]);
 
+  // Recalculo qué coches muestro al cambiar el nombre o la categoría.
   filtrados = computed(() => {
     const texto = this.busqueda().trim().toLowerCase();
     const categoria = this.categoria();

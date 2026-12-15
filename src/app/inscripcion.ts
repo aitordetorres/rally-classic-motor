@@ -16,6 +16,7 @@ export class Inscripcion {
       formulario.controls['anio'].setErrors({ entero: true });
     }
     if (formulario.invalid) {
+      // Marco los campos para que se vean todos los errores.
       formulario.control.markAllAsTouched();
       return;
     }

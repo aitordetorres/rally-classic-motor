@@ -1,18 +1,20 @@
 <h1>Itinerario y programa oficial</h1>
 <p>Horario de demostración para el proyecto académico.</p>
-<section class="section" aria-labelledby="horarios">
-  <h2 id="horarios">Horario de la jornada</h2>
-  <ol class="timeline">
-    @for (actividad of actividades; track actividad.hora) {
-      <li class="timeline__item">
-        <time class="timeline__time" [attr.datetime]="actividad.hora">{{ actividad.hora }}</time>
-        <div><strong>{{ actividad.nombre }}</strong><br>{{ actividad.lugar }}</div>
-      </li>
-    }
-  </ol>
-</section>
-<section class="section" aria-labelledby="ruta">
-  <h2 id="ruta">Mapa de las etapas</h2>
-  <img class="route-map" src="itinerario.png" alt="Ruta esquemática de ida y vuelta entre Puente del Rey y el Lago de la Casa de Campo." width="960" height="340">
-  <p>Etapa 1: Puente del Rey → Lago de la Casa de Campo. Etapa 2: regreso al Puente del Rey.</p>
-</section>
+<div class="program-layout">
+  <section class="program-layout__section" aria-labelledby="horarios">
+    <h2 id="horarios">Horario de la jornada</h2>
+    <ol class="timeline">
+      @for (actividad of actividades; track actividad.hora) {
+        <li class="timeline__item">
+          <time class="timeline__time" [attr.datetime]="actividad.hora">{{ actividad.hora }}</time>
+          <div><strong>{{ actividad.nombre }}</strong><br>{{ actividad.lugar }}</div>
+        </li>
+      }
+    </ol>
+  </section>
+  <section class="program-layout__section" aria-labelledby="ruta">
+    <h2 id="ruta">Mapa de las etapas</h2>
+    <img class="route-map" src="itinerario.png" alt="Ruta esquemática de ida y vuelta entre Puente del Rey y el Lago de la Casa de Campo." width="960" height="340">
+    <p>Etapa 1: Puente del Rey → Lago de la Casa de Campo. Etapa 2: regreso al Puente del Rey.</p>
+  </section>
+</div>
