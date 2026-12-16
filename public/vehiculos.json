@@ -6,7 +6,15 @@
     "categoria": "Turismo",
     "potencia": 76,
     "historial": "Su tamaño compacto y su agilidad hicieron del Mini un habitual de los rallies europeos en los años sesenta.",
-    "destacado": true
+    "destacado": true,
+    "foto": {
+      "archivo": "rally.jpg",
+      "alt": "Mini Cooper S rojo de rally, visto de frente",
+      "autor": "DeFacto",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Mini_Cooper_S_1966.jpg",
+      "licencia": "CC BY-SA 4.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
   },
   {
     "id": "porsche",
@@ -15,7 +23,15 @@
     "categoria": "Deportivo",
     "potencia": 188,
     "historial": "El 911 SC mantuvo la silueta y el motor bóxer trasero que identifican al modelo. Esta ficha representa una unidad de carretera.",
-    "destacado": true
+    "destacado": true,
+    "foto": {
+      "archivo": "porsche.jpg",
+      "alt": "Porsche 911 SC naranja visto desde delante y de lado",
+      "autor": "Bidgee",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1978%E2%80%931983_Porsche_911SC_1.jpg",
+      "licencia": "CC BY-SA 2.5 Australia",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by-sa/2.5/au/"
+    }
   },
   {
     "id": "seat",
@@ -24,6 +40,31 @@
     "categoria": "Coupé",
     "potencia": 118,
     "historial": "El 124 Sport fue la variante coupé de la familia 124, con motor de doble árbol de levas y una carrocería de dos puertas.",
-    "destacado": false
+    "destacado": false,
+    "foto": {
+      "archivo": "seat.jpg",
+      "alt": "SEAT 124 Sport 1800 blanco visto desde atrás",
+      "autor": "Spanish Coches",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1975_Seat_124_Sport_Coup%C3%A9_1800_(4642216635).jpg",
+      "licencia": "CC BY 2.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  {
+    "id": "alpine",
+    "nombre": "Alpine A110 1600 S",
+    "anio": 1971,
+    "categoria": "Deportivo",
+    "potencia": 138,
+    "historial": "El A110 1600 S ayudó a Alpine a ganar el Campeonato Internacional de Marcas en 1971, con victorias como la del Rally de Montecarlo.",
+    "destacado": false,
+    "foto": {
+      "archivo": "alpine.jpg",
+      "alt": "Alpine A110 azul fotografiado sobre el césped",
+      "autor": "Ltosnar",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Renault_Alpine_A110_1600S_01.jpg",
+      "licencia": "CC BY 4.0",
+      "enlaceLicencia": "https://creativecommons.org/licenses/by/4.0/"
+    }
   }
 ]

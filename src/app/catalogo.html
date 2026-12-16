@@ -21,6 +21,7 @@
     <!-- Dibujo una tarjeta por resultado. Uso el id para identificar el coche. -->
     @for (vehiculo of filtrados(); track vehiculo.id) {
       <article class="card">
+        <img class="card__photo" [src]="vehiculo.foto.archivo" [alt]="vehiculo.foto.alt" width="640" height="360" loading="lazy">
         <p class="eyebrow">{{ vehiculo.categoria }} · {{ vehiculo.anio }}</p>
         <h2>{{ vehiculo.nombre }}</h2>
         <p>{{ vehiculo.historial }}</p>

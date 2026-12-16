@@ -30,3 +30,11 @@ Web del evento académico con inicio, catálogo de vehículos, fichas técnicas,
 
 «El alumno debe ser capaz de explicar y modificar en directo cualquier parte de su código; lo que no sepa explicar no se considerará de su autoría».
 
+
+Las páginas de inicio, catálogo y ficha leen las imágenes de `vehiculos.json`. Las fotos se guardan en `public`. Las miniaturas se encuadran con CSS y las fichas muestran el crédito y la licencia.
+
+- [Porsche 911 SC, Bidgee](https://commons.wikimedia.org/wiki/File:1978%E2%80%931983_Porsche_911SC_1.jpg) · [CC BY-SA 2.5 Australia](https://creativecommons.org/licenses/by-sa/2.5/au/). Archivo reducido de tamaño.
+- [SEAT 124 Sport 1800, Spanish Coches](https://commons.wikimedia.org/wiki/File:1975_Seat_124_Sport_Coup%C3%A9_1800_(4642216635).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Archivo reducido de tamaño.
+- [Alpine A110 1600 S, Ltosnar](https://commons.wikimedia.org/wiki/File:Renault_Alpine_A110_1600S_01.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Archivo reducido de tamaño.
+
+Ficha del Alpine basada en el [historial deportivo del fabricante](https://www.alpine-cars.co.uk/motorsport.html) y su [dossier técnico](https://presse.alpinecars.de/alpine-zuruck-im-motorsport-kultmarke-setzt-traditionsreiche-rennhistorie-fort/?lang=deu).

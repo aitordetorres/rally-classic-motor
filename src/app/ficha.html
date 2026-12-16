@@ -2,6 +2,13 @@
 @if (vehiculo(); as coche) {
   <article class="card">
     <h1>{{ coche.nombre }}</h1>
+    <figure class="vehicle-photo">
+      <img class="vehicle-photo__image" [src]="coche.foto.archivo" [alt]="coche.foto.alt">
+      <figcaption class="vehicle-photo__credit">
+        Foto de <a [href]="coche.foto.fuente">{{ coche.foto.autor }}</a> ·
+        <a [href]="coche.foto.enlaceLicencia">{{ coche.foto.licencia }}</a> · Tamaño adaptado
+      </figcaption>
+    </figure>
     <dl class="specs">
       <div><dt>Año</dt><dd>{{ coche.anio }}</dd></div>
       <div><dt>Categoría</dt><dd>{{ coche.categoria }}</dd></div>

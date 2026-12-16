@@ -6,4 +6,13 @@ export interface Vehiculo {
   potencia: number;
   historial: string;
   destacado: boolean;
+  // Guardo la imagen y su crédito junto a los datos del coche.
+  foto: {
+    archivo: string;
+    alt: string;
+    autor: string;
+    fuente: string;
+    licencia: string;
+    enlaceLicencia: string;
+  };
 }

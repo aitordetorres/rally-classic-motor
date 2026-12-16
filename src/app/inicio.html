@@ -16,6 +16,7 @@
   <div class="vehicle-grid">
     @for (vehiculo of destacados(); track vehiculo.id) {
       <article class="card">
+        <img class="card__photo" [src]="vehiculo.foto.archivo" [alt]="vehiculo.foto.alt" width="640" height="360" loading="lazy">
         <p class="eyebrow">{{ vehiculo.categoria }} · {{ vehiculo.anio }}</p>
         <h3>{{ vehiculo.nombre }}</h3>
         <p>{{ vehiculo.historial }}</p>

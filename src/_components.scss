@@ -40,6 +40,31 @@
   overflow-wrap: anywhere;
 }
 
+.card__photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: v.$radius;
+  margin-bottom: v.$space-md;
+}
+
+.vehicle-photo {
+  max-width: 42rem;
+  margin: v.$space-md 0;
+}
+
+.vehicle-photo__image {
+  width: 100%;
+  height: auto;
+  border-radius: v.$radius;
+}
+
+.vehicle-photo__credit {
+  margin-top: v.$space-xs;
+  font-size: .85rem;
+}
+
 .field { display: grid; align-content: start; gap: v.$space-xs; font-weight: bold; }
 
 .field__input {
