@@ -7,6 +7,7 @@ import { Inscripcion } from './inscripcion';
 import { Programa } from './programa';
 
 export const routes: Routes = [
+  // La ruta vacía abre Inicio. Cada dirección carga su componente dentro del router-outlet.
   { path: '', component: Inicio, title: 'Inicio | Classic Motor' },
   { path: 'vehiculos', component: Catalogo, title: 'Vehículos | Classic Motor' },
   // Uso el id de la dirección para abrir la ficha del coche correcto.

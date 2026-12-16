@@ -15,6 +15,7 @@ export class Inicio {
 
   constructor() {
     inject(HttpClient).get<Vehiculo[]>('vehiculos.json').subscribe({
+      // En portada muestro solo los coches que tienen destacado a true en el JSON.
       next: vehiculos => this.destacados.set(vehiculos.filter(vehiculo => vehiculo.destacado)),
       error: () => this.error.set(true),
     });

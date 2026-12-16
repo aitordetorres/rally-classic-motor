@@ -16,9 +16,11 @@ export class Ficha {
 
   constructor() {
     // Busco un solo coche con el id de la dirección.
+    // En /vehiculos/mini, el parámetro id vale mini.
     const id = inject(ActivatedRoute).snapshot.paramMap.get('id');
     inject(HttpClient).get<Vehiculo[]>('vehiculos.json').subscribe({
       next: vehiculos => {
+        // Uso find porque para la ficha solo necesito el primer coche con ese id.
         this.vehiculo.set(vehiculos.find(vehiculo => vehiculo.id === id));
         this.cargando.set(false);
       },

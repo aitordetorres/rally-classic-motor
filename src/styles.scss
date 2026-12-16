@@ -23,6 +23,7 @@ img { display: block; max-width: 100%; }
 .site-header { border-top: 5px solid v.$leather; background: v.$green-dark; }
 .site-header__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: v.$space-xs v.$space-lg; padding-block: v.$space-sm; }
 .site-header__brand { color: white; font: bold 1.35rem v.$font-heading; text-decoration: none; }
+// Uso Flexbox para poner los enlaces en fila y dejar que salten si falta espacio.
 .site-nav { display: flex; flex-wrap: wrap; gap: 0 v.$space-sm; }
 .site-nav__link { display: flex; align-items: center; min-height: 44px; color: v.$cream; text-decoration: none; }
 .site-nav__link:hover, .site-nav__link--active { text-decoration: underline; }
@@ -41,6 +42,7 @@ img { display: block; max-width: 100%; }
 .specs dt { font-weight: bold; }
 .specs dd { margin: 0; }
 
+// En móvil dejo una columna. Más abajo activo la segunda a partir de 768 px.
 .program-layout { display: grid; gap: v.$space-lg; }
 .program-layout__section { min-width: 0; }
 
