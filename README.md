@@ -4,8 +4,8 @@ Web del evento académico con inicio, catálogo de vehículos, fichas técnicas,
 
 ## Enlaces de entrega
 
-- Repositorio público: **pendiente de publicar**.
-- Aplicación en producción: **pendiente de desplegar**.
+- Repositorio público: <https://github.com/aitordetorres/rally-classic-motor>.
+- Aplicación en producción: <https://eclectic-kelpie-88f2ab.netlify.app/>.
 
 ## Ejecutar en local
 
